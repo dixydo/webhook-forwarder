@@ -1,0 +1,11 @@
+node_modules
+.env
+.env.*
+!.env.example
+*.log
+.git
+.DS_Store
+.idea/
+.pnpm-store
+README.md
+src/test.js

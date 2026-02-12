@@ -1,0 +1,31 @@
+{
+  "name": "webhook-forwarder",
+  "packageManager": "pnpm@10.15.0",
+  "version": "1.0.0",
+  "description": "Receives webhook alerts and forwards them via configurable handlers (Telegram, Mailgun)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --no-deprecation src/index.js",
+    "dev": "node --no-deprecation --watch src/index.js"
+  },
+  "keywords": [
+    "alert",
+    "webhook",
+    "telegram",
+    "mailgun",
+    "notification"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dixydo/webhook-forwarder.git"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "grammy": "^1.34.0",
+    "form-data": "^4.0.0",
+    "mailgun.js": "^12.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+# Reference / manual run: HTTP on WEBHOOK_PORT only.
+# For local + production (with domain and HTTPS), use docker compose — caddy-entrypoint.sh generates the config.
+:{$WEBHOOK_PORT} {
+    reverse_proxy webhook:{$PORT}
+}
